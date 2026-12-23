@@ -5,7 +5,7 @@
 ## Install (with Claude Code)
 Open Claude Code in any folder and paste:
 
-> Install the skill from https://github.com/akankshatembe/reel-effects : run `git clone https://github.com/akankshatembe/reel-effects ~/.claude/skills/reel-effects`, then run `python3 ~/.claude/skills/reel-effects/scripts/setup.py` and fix anything it says is missing.
+> Install the skill from https://github.com/akankshatembe-byte/reel-effects : run `git clone https://github.com/akankshatembe-byte/reel-effects ~/.claude/skills/reel-effects`, then run `python3 ~/.claude/skills/reel-effects/scripts/setup.py` and fix anything it says is missing.
 
 Restart Claude Code, then say: **Add effects to this video.**
 
