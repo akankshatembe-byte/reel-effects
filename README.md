@@ -5,11 +5,11 @@
 ## Install (with Claude Code)
 Open Claude Code in any folder and paste:
 
-> Install the skill from https://github.com/akankshatembe-byte/reel-effects : run `git clone https://github.com/akankshatembe-byte/reel-effects ~/.claude/skills/reel-effects`, then run `python3 ~/.claude/skills/reel-effects/scripts/setup.py` and fix anything it says is missing.
+> Please install my free video effects pack for Claude Code. Download it from https://github.com/akankshatembe-byte/reel-effects into the skills folder inside the .claude folder in my home folder, so it ends up in a folder called reel-effects. Then run its setup script, fix anything it says is missing, and tell me in one line when it is ready.
 
 Restart Claude Code, then say: **Add effects to this video.**
 
-Needs Python 3, FFmpeg, Pillow and numpy (the setup script checks all four).
+Needs Python 3, FFmpeg, Pillow and numpy. The setup script checks all four. On Windows, use `python` instead of `python3` in every command below.
 
 ## Use it by hand
 ```

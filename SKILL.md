@@ -8,7 +8,7 @@ description: Adds animated effects (checklists, comment pop-ups, counters, timel
 35 original effects for vertical videos. They are drawn with Python (Pillow and numpy) and put into the video with FFmpeg. The original sound is kept.
 
 ## Before you start
-1. Run `python3 scripts/setup.py` once (use `python` on Windows). It checks Python, Pillow, numpy and FFmpeg. Fix anything it says is missing, then run it again until it prints READY.
+1. Run `python3 scripts/setup.py` once. On Windows use `python` instead of `python3` in every command in this skill. It checks Python, Pillow, numpy and FFmpeg. Fix anything it says is missing, then run it again until it prints READY.
 2. Find the video. Make sure it is vertical. Frames are rendered at 30 fps.
 
 ## How to use
